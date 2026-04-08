@@ -1,0 +1,6 @@
+asyncio
+click
+fastapi
+pydantic
+pyyaml
+uvicorn
